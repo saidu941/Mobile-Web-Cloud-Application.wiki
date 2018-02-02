@@ -1,6 +1,6 @@
 
 ## MS AND CS
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%201/Documentation/Screenshots/Masters%20and%20CS.png)
+![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%201/Documentation/Screenshots/MS%20CS.png)
 
 ## UG AND CS
 ![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%201/Documentation/Screenshots/UG%20and%20CS.png)
