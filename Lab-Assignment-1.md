@@ -3,7 +3,7 @@
 ![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%201/Documentation/Screenshots/Masters%20and%20CS.png)
 
 ## UG AND CS
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%201/Documentation/Screenshots/Undergrad%20and%20summer.png)
+![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%201/Documentation/Screenshots/UG%20and%20CS.png)
 
 ## PYTHON COURSE
 ![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%201/Documentation/Screenshots/python%20course.png)
