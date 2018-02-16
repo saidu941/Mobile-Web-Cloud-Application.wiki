@@ -1,3 +1,4 @@
+# PART 1
 # NEWS App
 
 
@@ -41,3 +42,13 @@
 
 ### Reference Link
 ![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/newsapp/Documentation/Directed:reference%20link%20for%20that%20particular%20news%20summary.png)
+
+
+
+
+
+# PART 2
+# TIC TAC TOE Game
+
+
+### Game Starts or for New Game
