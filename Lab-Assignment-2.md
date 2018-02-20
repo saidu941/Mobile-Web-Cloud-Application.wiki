@@ -1,48 +1,22 @@
 # PART 1
-# NEWS App
+# NEWS API
 
 
-
-
-### Registration
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/newsapp/Documentation/Register.png)
-
-
-
+### Register
+![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/News%20Api/Documentation/News%20API%20Register.png)
 
 ### Login
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/newsapp/Documentation/Login.png)
+![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/News%20Api/Documentation/News%20API%20login.png)
+
+### CNN News
+![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/News%20Api/Documentation/CNN%20news%20of%20A.png)
+
+### BBC News
+![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/News%20Api/Documentation/BBC%20news%20for%20Trump.png)
 
 
-
-
-### Available Sources
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/newsapp/Documentation/List%20of%20available%20sources.png)
-
-
-
-
-### News search
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/newsapp/Documentation/News%20search.png)
-
-
-
-
-### Bitcoin News
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/newsapp/Documentation/Bitcoin%20news.png)
-
-
-
-
-### SpaceX and BBC News
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/newsapp/Documentation/Spacex%20with%20BBC%20news.png)
-
-
-
-
-### Reference Link
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/newsapp/Documentation/Directed:reference%20link%20for%20that%20particular%20news%20summary.png)
-
+### News Sources
+![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%202/News%20Api/Documentation/News%20Sources.png)
 
 
 
