@@ -19,9 +19,6 @@
 ## Start
 ![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%203/src/D3_Twitter/documentation/twitter%20api%20start.png)
 
-## JSON
-![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%203/src/D3_Twitter/documentation/json.png)
-
 ## Data
 ![](https://github.com/saidu941/Mobile-Web-Cloud-Application/blob/master/Lab%20Assignments/Lab%20Assignment%203/src/D3_Twitter/documentation/data.png)
 
